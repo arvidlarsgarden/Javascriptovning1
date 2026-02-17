@@ -1,0 +1,22 @@
+<! DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <title>JavaScript Introduktion</title>
+    <script>
+     function showInternalMessage () {
+         alert('Hej från intern JavaScript!');
+        }
+    </script>
+    <script src="script.js"defer></Script>
+</head>
+    
+<body>
+    <h1>JavaScript Introduktion</h1>
+    <button id="inlineButton">Inline JavaScript</button>
+    <button id="internalButton">Internal JavaScript</button>
+    <button id="externalButton">External JavaScript</button>
+    <button id="inlineButton" onclick="alert('hej från inline JavaScript!')">Inline JavaScript</button>
+    <button id="internalButton" onclick="showInternalMessage()">Internal JavaScript</button>
+</body>
+</html>
